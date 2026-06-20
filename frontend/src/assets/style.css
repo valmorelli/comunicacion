@@ -1,3 +1,39 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@theme {
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #edeef0;
+  --color-primary: #004ac6;
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #434655;
+  --color-outline-variant: #c3c6d7;
+  --color-surface-container-high: #e7e8ea;
+  --color-primary-container: #2563eb;
+  --color-on-primary-container: #eeefff;
+  --color-surface-tint: #0053db;
+  --color-secondary: #585f6a;
+  --color-outline: #737686;
+  --color-surface-container-low: #f3f4f6;
+
+  --spacing-margin-desktop: 32px;
+  --spacing-unit: 8px;
+  --spacing-gutter: 16px;
+  --spacing-container-max: 1440px;
+
+  --font-label-xs: 'Inter', sans-serif;
+  --font-body-sm: 'Inter', sans-serif;
+  --font-body-md: 'Inter', sans-serif;
+  --font-title-sm: 'Inter', sans-serif;
+  --font-mono-technical: monospace;
+
+  --text-label-xs: 12px;
+  --text-body-sm: 14px;
+  --text-body-md: 16px;
+  --text-title-sm: 18px;
+  --text-mono-technical: 13px;
+}
+
 .checkerboard-pattern {
     background-color: #f8f9fb;
     background-image:
@@ -72,10 +108,6 @@
     height: 100%;
     object-fit: contain;
     display: block;
-}
-
-#file-input {
-    display: none;
 }
 
 .img-badge {
